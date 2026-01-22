@@ -1,0 +1,120 @@
+body {
+    padding-bottom: 500px;
+}
+
+h3 {
+     color: green;
+}
+
+p {
+    color: green;
+}
+
+/* Algum comentario */
+
+
+/*  classes */
+
+.paragraph {
+    background-color: black;
+    color: aqua;
+    padding: 5px;
+}
+/* IDs */
+#exclusive-title{
+    background-color: purple;
+    color: yellow;
+    padding: 3px;
+}
+/* ordem das regras */
+
+h2 {
+    border-bottom: 2px solid red;
+}
+
+.titulo {
+    border-bottom: 3px solid blue;
+}
+
+#algum-titulo {
+    border-bottom: 4px solid green;
+}
+
+/* nome de caores */
+
+.color-name {
+    color: rgb(190, 14, 14)
+}
+
+/* HEX */
+.hex {
+    color: #55a398;
+}
+
+.hex-2 {
+    color: #576A45;
+}
+
+.simple-hex {
+    color: #333;
+}
+.simple-hex-2 {
+    color: #a80fb9;
+}
+
+.rgb {
+    color: rgb(0,255,0);
+}
+
+/* RGBa */
+.rgba {
+    color: rgba(100,199,45, 0.9);
+}
+
+.hsl {
+    color: hsl(100, 20%, 305);
+}
+
+.bg {
+    background-color: #55a398;
+    color: yellow;
+}
+
+.bg-2 {
+    background-color: #a80fb9;
+    color: yellow;
+}
+
+/* opacidade */
+.opacidade {
+    background-color: #55a398;
+    opacity: 0.5;
+}
+
+.rgba-opacidade {
+    background-color: rgba(90, 120, 20, 0.1);
+}
+
+.bg-image {
+    background-image: url("../img/nature.jpg");
+    padding: 10px;
+    color: #fff;
+}
+
+/* centralizando img */
+
+.not-centred-bg,
+.centred-bg {
+    height: 400px;
+    width: 400px;
+    background-image: url(../img/bridge.jpg);
+}
+
+.centred-bg {
+    background-position: center;
+    background-size: cover;
+}
+
+.not-centred-bg {
+
+}
